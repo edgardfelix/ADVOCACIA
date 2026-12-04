@@ -1,0 +1,23 @@
+# EF SOLUTIONS — UI, MOTION & EDITORIAL SYSTEM (HTML/CSS/JS PURO)
+
+## 1. DIREÇÃO DE ARTE & REFERÊNCIA EDITORIAL
+- Estética inspirada em Awwwards, Godly, Minimal Gallery, Lapa Ninja e Land-book: ritmo editorial limpo, hierarquia tipográfica clara, espaços em branco generosos e foco em direção de arte.
+- Arquitetura visual baseada na referência OHZI / dark gallery: alto contraste, superfícies bem definidas (#000000, #111111, #f5f5f7), bordas retas (0px) ou linhas finas (1px) sem ruído visual desnecessário.
+- Tipografia com contraste intencional de peso e tracking positivo (ex.: Unbounded para impacto arquitetônico ou combinação editorial limpa conforme o nicho).
+
+## 2. ENGENHARIA DE ANIMAÇÃO (COREOGRAFIA & PERFORMANCE)
+- Anime exclusivamente propriedades compostas pela GPU (`transform` e `opacity`) e `clip-path` pontual. Nunca anime `width`, `height`, `top`, `left` ou `margin`.
+- Curvas de aceleração naturais (easings):
+  - Entrada/revelação editorial: `cubic-bezier(0.22, 1, 0.36, 1)`
+  - Microinteração rápida (botões/links): `cubic-bezier(0.25, 1, 0.5, 1)`
+- Coreografia de scroll (IntersectionObserver em JS puro):
+  - Revele blocos com deslocamento sutil (`translateY(24px)` -> `0`) e `opacity: 0` -> `1`, com escalonamento (`stagger`) de `80ms` a `120ms` entre cards.
+- Microinterações táteis:
+  - Hover de botões/cards com resposta imediata (180ms–260ms), feedback de foco acessível (`:focus-visible`) e efeito magnética/inclinação suave apenas onde agregar valor.
+- Acessibilidade obrigatória:
+  - Inclua `@media (prefers-reduced-motion: reduce)` desativando transições longas e movimentos contínuos.
+
+## 3. ARQUITETURA DE CÓDIGO (ECONOMIA DE TOKENS)
+- Apenas HTML5 semântico, CSS3 moderno (Custom Properties, Grid, Flexbox, `clamp()`) e JavaScript Vanilla (ES6+ modular, sem dependências externas pesadas).
+- Classes sempre escopadas por prefixo do projeto/nicho (ex.: `.adv-header`, `.adv-hero`, `.adv-card`).
+- Componentes externos (como Uiverse.io) devem ser isolados, ter classes renomeadas para evitar colisão, manter os créditos originais no comentário e ter paleta adaptada ao nicho.

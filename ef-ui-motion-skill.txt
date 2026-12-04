@@ -1,0 +1,8 @@
+# SKILL: EF UI, MOTION & EDITORIAL ART DIRECTION
+
+Quando ativada para criar ou refinar UI em HTML, CSS e JS puro:
+1. Aplique ritmo editorial (Awwwards / Godly / Minimal Gallery / Lapa Ninja / Land-book) combinado à base dark/arquitetônica do projeto.
+2. Garanta que toda animação use apenas `transform`, `opacity` ou `clip-path` pontual, com easings `cubic-bezier(0.22, 1, 0.36, 1)` (entrada) e `cubic-bezier(0.25, 1, 0.5, 1)` (microinteração).
+3. Use `IntersectionObserver` leve em JS puro para reveals e stagger (`80ms–120ms`), nunca bloqueando o scroll nem animando propriedades de layout (`width`, `height`, `top`, `left`).
+4. Inclua sempre `@media (prefers-reduced-motion: reduce)`.
+5. Mantenha classes prefixadas por nicho/componente, zero frameworks externos e entrega modular (um arquivo ou seção por vez).
